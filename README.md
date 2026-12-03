@@ -57,7 +57,7 @@ Métodos Numéricos y arbol están arriba, en las que se prueban en el cel.
 | [SistemaRedVialGuatemala](https://github.com/Said1Ojeda/SistemaRedVialGuatemala) | 22 departamentos, 340 municipios y 33 rutas en SQL Server con vistas, funciones, procedimientos y triggers, más app de escritorio en C# |
 | [TelcoIngeUmg](https://github.com/Said1Ojeda/TelcoIngeUmg) | Sistema en C# por capas, datos, lógica, presentación y seguridad |
 | [RestauranteDelicias](https://github.com/Said1Ojeda/RestauranteDelicias) | Mesas, órdenes, cocina y caja en WinForms con Dapper sobre SQL Server |
-| Gestión escolar | Roles de admin, docente y alumno, horarios, notas y asistencia en PHP y MySQL |
+| [SistemaColegioV1](https://github.com/Said1Ojeda/SistemaColegioV1) | Alumnos, notas, pagos y solvencias, con permisos por módulo, bitácora y dashboard, en PHP y MySQL |
 
 ---
 
