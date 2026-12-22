@@ -17,7 +17,6 @@ Los sistemas del trabajo son privados, así que aquí solo te cuento qué resuel
 - **Pases QR para eventos.** Una Power App genera los códigos y otra los escanea en la entrada para validar al instante. Se usa de forma masiva en los eventos de la institución.
 - **Quinielas en Power Apps.** Toda la institución participa sin hojas de Excel dando vueltas por correo.
 - **Reportes PDF en ColdFusion 8.** Sí, el de 2008 y sin acceso al Administrator. Como `cfdocument` no justifica texto, armo los PDF directo con iText. Lo que he aprendido peleando con ese motor lo fui juntando en [coldfusion-recetas](https://github.com/Said1Ojeda/coldfusion8-recetas).
-- **Sistema de correspondencia.** Controla los documentos que entran a un departamento, con correlativos automáticos, avisos por correo y un tablero que mide la carga real de cada persona.
 
 ---
 
