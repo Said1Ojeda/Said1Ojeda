@@ -10,50 +10,43 @@ Lo que más me gusta es agarrar un proceso que la gente hace a mano, en Excel o 
 
 ---
 
-### Lo que he construido
+### En el trabajo
 
-Los del trabajo son privados, así que aquí te cuento qué hacen. Los que tienen enlace los puedes abrir y probar.
+Los sistemas del trabajo son privados, así que aquí solo te cuento qué resuelven.
 
-**Sistema de Correspondencia**, mi proyecto favorito.
-Nació para controlar los documentos que entran a un departamento y terminó siendo el centro de operaciones del equipo:
-
-- Registro de cada documento con su PDF, número de tarea y hoja de trámite, asignado a una persona, a varias o a todo el equipo.
-- Notificaciones por correo con diseño propio, conectadas a **Power Automate**, más recordatorios para lo que se queda atrasado.
-- **Correlativos automáticos** para oficios y memos de varias áreas, sin que nadie tenga que llevar el número en un cuaderno.
-- Generación de **hojas de trámite en Word** con un clic: arma la fecha en español, las iniciales del firmante y la lista de candidatos.
-- **Dashboard de cargas laborales con carga ponderada.** No cuenta cuántas plazas tiene cada quien, sino cuánto pesan según su fase, su estado y sus atrasos. Así se ve quién está realmente saturado y no solo quién tiene más filas.
-- Bitácora de cada acción, roles de usuario, catálogos editables e importadores desde CSV.
-
-Todo en PHP y MySQL, con JavaScript y Chart.js para los dashboards.
-
-**Quinielas institucionales en Power Apps**
-Para que toda la institución participara en las quinielas sin hojas de Excel dando vueltas por correo.
-
-**Generador de códigos QR + app para escanearlos**
-Una Power App que genera los QR y otra app que los lee para registrar y validar al instante.
-
-**[ConvertDocs](https://said1ojeda.github.io/ConvertDocs/)**
-Unir, comprimir y pasar PDFs a Word, incluidos los escaneados, en un servidor sin internet y donde no se puede instalar nada. La solución fue correr todo en el navegador, OCR incluido, así que los archivos nunca salen de la compu.
-
-**[SQL a la Bala](https://said1ojeda.github.io/SQL-a-la-Bala/)**
-Una app para aprender SQL Server a puro reto, como las apps de idiomas. Escribes T-SQL de verdad en el navegador y te explica los errores en español con su número, el 207, el 547 y compañía.
-
-**Reportes PDF en ColdFusion 8**
-Sí, ColdFusion de 2008, sin acceso al Administrator. El `cfdocument` no justifica texto, así que terminé armando los PDF directo con iText desde Java para que salieran como deben. Esa y otras soluciones las fui juntando en [coldfusion-recetas](https://github.com/Said1Ojeda/coldfusion8-recetas), por si a alguien más le toca el motor viejo.
+- **Pases QR para eventos.** Una Power App genera los códigos y otra los escanea en la entrada para validar al instante. Se usa de forma masiva en los eventos de la institución.
+- **Quinielas en Power Apps.** Toda la institución participa sin hojas de Excel dando vueltas por correo.
+- **Reportes PDF en ColdFusion 8.** Sí, el de 2008 y sin acceso al Administrator. Como `cfdocument` no justifica texto, armo los PDF directo con iText. Lo que he aprendido peleando con ese motor lo fui juntando en [coldfusion-recetas](https://github.com/Said1Ojeda/coldfusion8-recetas).
+- **Sistema de correspondencia.** Controla los documentos que entran a un departamento, con correlativos automáticos, avisos por correo y un tablero que mide la carga real de cada persona.
 
 ---
 
-### En la U
+### Para probar
+
+Estos son públicos y corren en el navegador, también en el cel.
+
+| Proyecto | Qué hace |
+|---|---|
+| [SQL a la Bala](https://said1ojeda.github.io/SQL-a-la-Bala/) | Aprender SQL Server a puro reto. Escribes T-SQL de verdad y te explica los errores en español, el 207, el 547 y compañía |
+| [ConvertDocs](https://said1ojeda.github.io/ConvertDocs/) | Unir, comprimir y pasar PDFs a Word sin subirlos a ningún lado, OCR incluido. Nació para un servidor sin internet y hoy lo usa la gerencia |
+| [Allez!](https://said1ojeda.github.io/Aprender-Frances/) | Francés desde el español en lecciones de cinco minutos, con voz y repaso espaciado |
+| [Química Orgánica](https://said1ojeda.github.io/QuimicaOrganicaPractica/) | 11 temas con ejercicios paso a paso, flashcards y un simulacro de examen con cronómetro |
+| [Culebrita](https://said1ojeda.github.io/Juego.Culebrita/) | La de siempre, pero con neón, poderes y récord |
+| [JuGeometry](https://said1ojeda.github.io/JuGeometry/) | Juego de ritmo y salto con modos que cambian al pasar por portales |
+
+---
+
+### Más proyectos
 
 | Proyecto | Qué es |
 |---|---|
-| [MetodosNumericosPremiumApp](https://github.com/Said1Ojeda/MetodosNumericosPremiumApp) | App para el curso de Métodos Numéricos |
+| [RestauranteDelicias](https://github.com/Said1Ojeda/RestauranteDelicias) | Sistema de restaurante en C# con SQL Server: mesas, órdenes, cocina y cobro, con varias cajas trabajando a la vez |
 | [TelcoIngeUmg](https://github.com/Said1Ojeda/TelcoIngeUmg) | Sistema en C#/.NET con arquitectura por capas (datos, lógica, presentación y seguridad) |
+| [MetodosNumericosPremiumApp](https://github.com/Said1Ojeda/MetodosNumericosPremiumApp) | App para el curso de Métodos Numéricos |
 | [SistemaRedVialGuatemala](https://github.com/Said1Ojeda/SistemaRedVialGuatemala) | Proyecto sobre la red vial de Guatemala |
 | [arbol](https://github.com/Said1Ojeda/arbol) | Árboles binarios y AVL paso a paso, con retos |
-| [QuimicaOrganicaPractica](https://said1ojeda.github.io/QuimicaOrganicaPractica/) | Para repasar Química Orgánica, con ejercicios, flashcards y un simulacro de examen |
 
-Y cosas por gusto: [Allez!](https://said1ojeda.github.io/Aprender-Frances/), una app para aprender francés desde el español con lecciones de cinco minutos, juegos como la [Culebrita](https://github.com/Said1Ojeda/Juego.Culebrita) y [JuGeometry](https://github.com/Said1Ojeda/JuGeometry), y páginas para negocios de gente cercana.
+Y aparte, páginas para negocios de gente cercana.
 
 ---
 
@@ -80,7 +73,7 @@ En el día a día: ColdFusion, SQL Server y JavaScript. Lo demás lo uso según 
 ### Ahora mismo
 
 - Sacando adelante el 7mo semestre.
-- Modernizando mi sistema de correspondencia y los reportes del trabajo.
+- Modernizando los sistemas y reportes del trabajo.
 - Metiéndole más retos a SQL a la Bala.
 
 ---
