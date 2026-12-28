@@ -4,7 +4,7 @@
 
 ## Hola, soy Said
 
-Estudio **Ingeniería en Sistemas** (voy en 7mo semestre) y al mismo tiempo trabajo como desarrollador. De día hago sistemas para que una institución funcione mejor, y de noche saco tareas, proyectos y cualquier idea que se me meta en la cabeza.
+Estudio **Ingeniería en Sistemas** (voy en 7mo semestre) y al mismo tiempo trabajo como desarrollador. De día mejoro sistemas para que una institución funcione mejor, y de noche saco tareas, proyectos y cualquier idea que se me meta en la cabeza.
 
 Lo que más me gusta es agarrar un proceso que la gente hace a mano, en Excel o en papel, y convertirlo en algo que se haga solo.
 
@@ -12,16 +12,16 @@ Lo que más me gusta es agarrar un proceso que la gente hace a mano, en Excel o 
 
 ### En el trabajo
 
-Casi todo lo del trabajo es privado, así que aquí cuento qué hice y para qué sirve. Todas las apps funcionan en el cel.
+Casi todo lo del trabajo es privado, así que aquí cuento qué hice y para qué sirve. Casi todas las apps funcionan en el cel.
 
 **Sistema de correspondencia**
-Controla los documentos que entran al departamento, los asigna a una persona o a todo el equipo y lleva los correlativos de oficios y memos. Avisa por correo con Power Automate y tiene un dashboard que mide la carga real de cada quien. Lo pasé completo a una versión en Excel con macros y después a Power Apps con Claude Code, donde ya corre en DLL, DDP y DBI.
+Controla los documentos que entran al departamento, los asigna a una persona o a todo el equipo y lleva los correlativos de oficios, memos etc. Avisa por correo con Power Automate y tiene un dashboard que mide la carga real de cada quien. Lo pasé completo a una versión en Excel con macros y después a Power Apps, donde ya corre en DLL, DDP y DBI.
 
 **Eventos digitales**
-Dos apps en Power Apps. Con RH_ReservaDigitalEventos los colaboradores reservan su lugar y reciben su pase QR, y con RH_ControlDigitalEventos se escanea en la entrada. Se usan de forma masiva en los eventos de la institución.
+Dos apps en Power Apps. Con una los colaboradores reservan su lugar y reciben su pase QR, y con otra se escanea en la entrada. Se usan de forma masiva en los eventos de la institución.
 
 **[ConvertDocs](https://said1ojeda.github.io/ConvertDocs/)**
-Une, comprime, edita y pasa PDFs a Word, incluidos los escaneados, y se usa a diario en la oficina. El servidor no tiene salida a internet, así que todo corre en el navegador, OCR incluido. Este sí es público.
+Une, comprime, edita y pasa PDFs a Word, incluidos los escaneados para usar en la oficina. El servidor no tiene salida a internet, así que todo corre en el navegador, OCR incluido. Este sí es público. (el Unico)
 
 **Quinielas institucionales**
 Las quinielas internas de la institución, hechas en Power Apps.
@@ -31,7 +31,7 @@ Las quinielas internas de la institución, hechas en Power Apps.
 ### En casa
 
 **Laboratorio de ciberseguridad**
-Armé un laboratorio virtual en mi laptop con VMware Workstation, Kali Linux como atacante y Metasploitable 2 como víctima. Las dos máquinas viven en una red host-only aislada, así que la víctima no tiene internet ni toca la red de la casa. Antes de cada práctica dejo snapshots para regresar todo a como estaba en segundos.
+Armé un laboratorio virtual en mi laptop con VMware Workstation, Kali Linux como atacante y Metasploitable 2 como víctima jejej. Las dos máquinas viven en una red host-only aislada, así que la víctima no tiene internet ni toca la red de la casa. Antes de cada práctica dejo snapshots para regresar todo a como estaba en segundos.
 
 Ahí practico reconocimiento con nmap, herramientas de OSINT y lo que voy aprendiendo en mis cursos de ciberseguridad. Lo siguiente es seguridad móvil con un celular viejo y apps vulnerables a propósito. La meta a largo plazo es el análisis forense informático.
 
@@ -86,7 +86,7 @@ En el día a día: ColdFusion, SQL Server y JavaScript. Lo demás lo uso según 
 ### Ahora mismo
 
 - Sacando adelante el 7mo semestre.
-- Armando la librería de reportes PDF para el equipo.
+- En cursos particulares de Ciberseguridad
 - Metiéndole más retos a SQL a la Bala y puliendo Restaurante Delicias por fases.
 
 ---
