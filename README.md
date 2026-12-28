@@ -12,32 +12,28 @@ Lo que más me gusta es agarrar un proceso que la gente hace a mano, en Excel o 
 
 ### En el trabajo
 
-Casi todo lo del trabajo es privado, así que aquí cuento qué hace cada cosa y qué fue lo difícil.
-
-**Reportes PDF en un ColdFusion de 2008**
-En producción corre ColdFusion 8 con Java 1.6 y no tenemos acceso al Administrator. El `cfdocument` de esa versión ignora el texto justificado, y los informes oficiales tienen que salir justificados sí o sí. Así que terminé armando los PDF directo con Java desde ColdFusion.
-- Los textos largos llegaban vacíos por el DSN, entonces los pido en pedazos de 4000 y los vuelvo a unir.
-- Esos textos traen HTML con negritas y viñetas, y los convierto en párrafos justificados que se ven igual que en pantalla.
-- Ahora estoy armando una librería común para que mis compañeros saquen un reporte con pocas líneas, idéntico a los que antes se hacían en PHP.
-
-**Resumen de convocatorias y plazas**
-Era un Excel que la jefa armaba a mano cada vez, con sus tablas dinámicas y gráficas. Ahora hay una pantalla donde lo genera con un clic y ya sale con todo armado.
-- Las convocatorias y plazas nuevas aparecen solas, sin tocar código.
-- Se filtra por grupo de prioridad y trae gráficas de participantes, estado de cada convocatoria y avance por grupo.
-- Lo siguiente es un tablero para medir cuánto tarda cada convocatoria.
-
-**Cierre anual del bono escolar y el bono guardería**
-Cada año alguien tenía que mover a mano la data al histórico y renombrar las carpetas de los certificados que suben los colaboradores. Como hay dinero de por medio, eso no se puede hacer a la ligera.
-- Ahora es un botón que solo aparece cuando el módulo está bloqueado, y todo va dentro de una transacción.
-- Mueve los registros, renombra la carpeta con el año y crea la nueva vacía.
-- Cada movimiento queda en la bitácora, y si se corre dos veces el mismo año avisa antes.
+Casi todo lo del trabajo es privado, así que aquí cuento qué hice y para qué sirve. Todas las apps funcionan en el cel.
 
 **Sistema de correspondencia**
-Controla los documentos que entran al departamento, los asigna a una persona o a todo el equipo, avisa por correo con Power Automate y lleva los correlativos de oficios y memos. Tiene un dashboard que mide la carga real de cada quien según la fase y los atrasos, no solo cuántas filas tiene. Después lo pasé completo a una versión en Excel con macros.
+Controla los documentos que entran al departamento, los asigna a una persona o a todo el equipo y lleva los correlativos de oficios y memos. Avisa por correo con Power Automate y tiene un dashboard que mide la carga real de cada quien. Lo pasé completo a una versión en Excel con macros y después a Power Apps con Claude Code, donde ya corre en DLL, DDP y DBI.
 
-**Power Apps para toda la institución**
-- **Quinielas**: para que todos participaran sin hojas de Excel dando vueltas por correo.
-- **Códigos QR**: una app que los genera y otra que los escanea para registrar y validar al instante. Se usa de forma masiva en los eventos.
+**Eventos digitales**
+Dos apps en Power Apps. Con RH_ReservaDigitalEventos los colaboradores reservan su lugar y reciben su pase QR, y con RH_ControlDigitalEventos se escanea en la entrada. Se usan de forma masiva en los eventos de la institución.
+
+**[ConvertDocs](https://said1ojeda.github.io/ConvertDocs/)**
+Une, comprime, edita y pasa PDFs a Word, incluidos los escaneados, y se usa a diario en la oficina. El servidor no tiene salida a internet, así que todo corre en el navegador, OCR incluido. Este sí es público.
+
+**Quinielas institucionales**
+Las quinielas internas de la institución, hechas en Power Apps.
+
+---
+
+### En casa
+
+**Laboratorio de ciberseguridad**
+Armé un laboratorio virtual en mi laptop con VMware Workstation, Kali Linux como atacante y Metasploitable 2 como víctima. Las dos máquinas viven en una red host-only aislada, así que la víctima no tiene internet ni toca la red de la casa. Antes de cada práctica dejo snapshots para regresar todo a como estaba en segundos.
+
+Ahí practico reconocimiento con nmap, herramientas de OSINT y lo que voy aprendiendo en mis cursos de ciberseguridad. Lo siguiente es seguridad móvil con un celular viejo y apps vulnerables a propósito. La meta a largo plazo es el análisis forense informático.
 
 ---
 
@@ -53,7 +49,6 @@ Controla los documentos que entran al departamento, los asigna a una persona o a
 
 **Sistemas**
 
-- **[ConvertDocs](https://said1ojeda.github.io/ConvertDocs/)**. Une, comprime, edita y pasa PDFs a Word, incluidos los escaneados. Lo hice porque en la oficina siempre había que subir documentos a páginas de internet, y no todos deberían salir de la compu. Todo corre en el navegador, OCR incluido, y lo usa la gerencia donde trabajo.
 - **[Restaurante Delicias](https://github.com/Said1Ojeda/RestauranteDelicias)**. Sistema completo de restaurante en C# con SQL Server. Tiene mesas que cambian de color según su estado, una pantalla oscura para cocina que se pone en rojo si un pedido pasa de 15 minutos, login con PIN, cobro dividido y corte de caja. Varias cajas y meseros trabajan al mismo tiempo.
 - **[Red Vial Guatemala](https://github.com/Said1Ojeda/SistemaRedVialGuatemala)**. Distancias entre los 22 departamentos y los 340 municipios, rutas directas entre cabeceras y los recorridos del árbol para buscar un departamento. Hecho para Bases de Datos.
 - **[TelcoIngeUmg](https://github.com/Said1Ojeda/TelcoIngeUmg)**. Sistema en C# con arquitectura por capas: datos, lógica, presentación y seguridad.
